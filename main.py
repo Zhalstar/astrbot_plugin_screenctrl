@@ -78,6 +78,8 @@ class ScreenshotPlugin(Star):
     @filter.event_message_type(filter.EventMessageType.ALL, priority=1)
     async def on_poke(self, event: AiocqhttpMessageEvent):
         """戳一戳截图"""
+        if not isinstance(event, AiocqhttpMessageEvent):
+            return
         if (
             not self.conf["poke_screenshot"]
             or not event.is_admin()

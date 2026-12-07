@@ -1,5 +1,9 @@
 # 更新日志
 
+## v1.1.4
+
+- 忽略非 aiocqhttp 消息事件，避免 AgentWakeupEvent 进入戳一戳截图处理逻辑。
+
 ## v1.1.3
 
 - 仓库迁移到 https://github.com/Zhalstar 账号下
