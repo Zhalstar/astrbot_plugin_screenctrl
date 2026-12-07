@@ -30,7 +30,7 @@ class ScreenshotService:
         """
         Capture the screen and return the saved file path.
         """
-        save_name = datetime.now().strftime("screenshot_%Y%m%d_%H%M%S.png")
+        save_name = datetime.now().strftime("screenctrl_screenshot_%Y%m%d_%H%M%S.png")
         save_path = self.temp_dir / save_name
         for backend in (
             self._capture_mss,

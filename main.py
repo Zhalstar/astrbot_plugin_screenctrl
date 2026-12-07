@@ -21,12 +21,10 @@ from .screenshot_service import ScreenshotService
 
 
 class ScreenshotPlugin(Star):
-    _plugin_name = "astrbot_plugin_screenctrl"
-
     def __init__(self, context: Context, config: AstrBotConfig):
         super().__init__(context)
         self.conf = config
-        self.temp_dir = Path(get_astrbot_temp_path()) / self._plugin_name
+        self.temp_dir = Path(get_astrbot_temp_path())
         self.service = ScreenshotService(self.temp_dir)
 
         self.last_trigger_time: dict[int, float] = {}
